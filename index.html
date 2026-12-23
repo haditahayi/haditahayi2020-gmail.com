@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07111f">
+<title>HADI AI</title>
+<style>
+body {
+  margin: 0;
+  background: #07111f;
+  color: white;
+  font-family: Tahoma, sans-serif;
+  text-align: center;
+}
+header {
+  padding: 35px 15px;
+  background: #10243b;
+}
+h1 {
+  color: #00d9ff;
+  font-size: 35px;
+}
+main { padding: 25px; }
+.box {
+  background: #14283e;
+  padding: 22px;
+  border-radius: 18px;
+  margin: 15px auto;
+  max-width: 450px;
+}
+button {
+  background: #00c8ef;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+  margin: 8px;
+}
+input {
+  width: 85%;
+  padding: 13px;
+  border-radius: 9px;
+  border: none;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>HADI AI</h1>
+<p>دستیار هوشمند اختصاصی هادی</p>
+</header>
+<main>
+<div class="box">
+<h2>خوش آمدی</h2>
+<p>نسخه اولیه HADI AI آماده است.</p>
+</div>
+<div class="box">
+<h3>دستیار هوشمند</h3>
+<input id="question" placeholder="پیامت را بنویس...">
+<br><br>
+<button onclick="sendMessage()">ارسال</button>
+<p id="answer"></p>
+</div>
+</main>
+<script>
+function sendMessage() {
+let q = document.getElementById("question").value;
+document.getElementById("answer").innerText =
+q ? "پیام شما ثبت شد: " + q : "لطفاً پیامت را بنویس.";
+}
+</script>
+</body>
+</html>
