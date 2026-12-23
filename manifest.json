@@ -1,26 +1,27 @@
 
 {
+  "id": "/haditahayi2020-gmail.com/",
   "name": "HADI AI",
   "short_name": "HADI AI",
-  "description": "Personal AI Assistant",
-  "start_url": "./",
-  "scope": "./",
+  "description": "دستیار هوشمند مدیریت کارخانه",
+  "start_url": "/haditahayi2020-gmail.com/",
+  "scope": "/haditahayi2020-gmail.com/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#071426",
-  "theme_color": "#071426",
-  "lang": "fa",
-  "dir": "rtl",
+  "background_color": "#101820",
+  "theme_color": "#101820",
   "icons": [
     {
       "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
